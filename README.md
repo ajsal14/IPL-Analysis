@@ -5,6 +5,10 @@
 This repository contains an end-to-end IPL (Indian Premier League) analytics project built using SQL for data processing and Power BI for visualization.
 The goal is to analyze player and team performance based on runs, strike rates, innings, opposition, and team contributions.
 
+![Dashboard Part](https://github.com/ajsal14/IPL-Analysis/blob/main/Dasboard%201)
+![Dashboard Part](https://github.com/ajsal14/IPL-Analysis/blob/main/Dashborad%202)
+
+
 ## 🚀 Project Overview
 
 This project transforms raw IPL data into meaningful insights using SQL queries and Power BI dashboards. It includes:
